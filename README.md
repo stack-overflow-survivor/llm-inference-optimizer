@@ -1,17 +1,3 @@
----
-title: LLM Inference Optimizer
-emoji: ⚡
-colorFrom: purple
-colorTo: indigo
-sdk: gradio
-sdk_version: 5.9.1
-app_file: app.py
-pinned: false
-license: mit
-short_description: Benchmark continuous batching, quantization, KV cache
-python_version: "3.10"
----
-
 # LLM Inference Optimizer
 
 Benchmarks batching, quantization, and KV cache tradeoffs for LLM serving with a Gradio dashboard.
